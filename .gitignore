@@ -5,7 +5,18 @@ build/
 dist/
 wheels/
 *.egg-info
-.env
 
 # Virtual environments
 .venv
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.my.cnf
